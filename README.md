@@ -1,21 +1,17 @@
-# calmemer
-SE221029-Ruhab A.Rahim-8B
-A new Flutter project.
+## API Used
+JSONPlaceholder API
 
-SignUpSreen
-<img width="598" height="800" alt="Screenshot 2026-05-11 194244" src="https://github.com/user-attachments/assets/58e69c4d-c5e1-4a88-b24f-b2093e140064" />
+https://jsonplaceholder.typicode.com/
 
-LoginScreen
-<img width="626" height="879" alt="Screenshot 2026-05-11 194129" src="https://github.com/user-attachments/assets/a5fa5951-347a-4610-ba80-31fd53d51b8a" />
+## Documentation Followed
+https://jsonplaceholder.typicode.com/guide
 
-DashboardScreen
-<img width="610" height="881" alt="Screenshot 2026-05-11 194137" src="https://github.com/user-attachments/assets/cefe70be-4505-4666-93ec-84ad2ea75c42" />
+## Branch Name
+feature/course-api-integration
+<img width="617" height="872" alt="Screenshot 2026-05-24 143632" src="https://github.com/user-attachments/assets/76146e11-1430-45b9-b68f-a1248f89f784" />
 
-DetailScreen
-<img width="616" height="885" alt="Screenshot 2026-05-11 194153" src="https://github.com/user-attachments/assets/b0cf83df-e1d5-4790-ac69-9990074ac862" />
-<img width="618" height="883" alt="Screenshot 2026-05-11 194209" src="https://github.com/user-attachments/assets/57beef2b-1548-4dd1-8c7a-4d22b814a17a" />
-<img width="612" height="887" alt="Screenshot 2026-05-11 194201" src="https://github.com/user-attachments/assets/06c5ad7c-5a21-4347-9072-550c92116fdf" />
-
+<img width="361" height="370" alt="Screenshot 2026-05-24 143742" src="https://github.com/user-attachments/assets/d0e3f1ff-9481-401e-ad89-f04e210d3842" />
+<img width="613" height="882" alt="Screenshot 2026-05-24 143641" src="https://github.com/user-attachments/assets/9bb062f3-dca1-42b1-87e8-abf6f1dae1cf" />
 
 
 
