@@ -1,16 +1,12 @@
+import 'package:calmemer/course_screen.dart';
 import 'package:calmemer/details.dart';
 import 'package:flutter/material.dart';
 
 class DashboardScreen extends StatelessWidget {
-
-  // ✅ RECEIVE USER NAME
   final String userName;
 
-  DashboardScreen({
-    required this.userName,
-  });
+  DashboardScreen({required this.userName});
 
-  // ✅ SUBJECT LIST
   final List<String> subjects = [
     'Mobile App Development',
     'Software Re-engineering',
@@ -20,38 +16,30 @@ class DashboardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
-      // ✅ DRAWER
       drawer: Drawer(
         child: ListView(
           padding: EdgeInsets.zero,
 
           children: [
-
             DrawerHeader(
-              decoration: BoxDecoration(
-                color: Colors.blue,
-              ),
+              decoration: BoxDecoration(color: Colors.blue),
 
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
 
-                  // ✅ AVATAR
+                children: [
                   CircleAvatar(
                     radius: 30,
                     backgroundColor: Colors.white,
-                    child: Icon(
-                      Icons.person,
-                      size: 35,
-                      color: Colors.blue,
-                    ),
+
+                    child: Icon(Icons.person, size: 35, color: Colors.blue),
                   ),
 
                   SizedBox(height: 10),
 
                   Text(
                     userName,
+
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 22,
@@ -83,12 +71,10 @@ class DashboardScreen extends StatelessWidget {
         ),
       ),
 
-      // ✅ APPBAR
       appBar: AppBar(
         title: Text('Dashboard'),
 
-        backgroundColor:
-            const Color.fromARGB(255, 106, 181, 244),
+        backgroundColor: const Color.fromARGB(255, 106, 181, 244),
 
         actions: [
           IconButton(
@@ -101,7 +87,6 @@ class DashboardScreen extends StatelessWidget {
         ],
       ),
 
-      // ✅ BODY
       body: Padding(
         padding: const EdgeInsets.all(16),
 
@@ -109,38 +94,26 @@ class DashboardScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
 
           children: [
-
-            // ✅ WELCOME SECTION
             Row(
               children: [
-
                 CircleAvatar(
                   radius: 25,
                   backgroundColor: Colors.blue.shade100,
 
-                  child: Icon(
-                    Icons.person,
-                    color: Colors.blue,
-                  ),
+                  child: Icon(Icons.person, color: Colors.blue),
                 ),
 
                 SizedBox(width: 12),
 
                 Column(
-                  crossAxisAlignment:
-                      CrossAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
 
                   children: [
-
-                    Text(
-                      'Welcome,',
-                      style: TextStyle(
-                        color: Colors.grey,
-                      ),
-                    ),
+                    Text('Welcome,', style: TextStyle(color: Colors.grey)),
 
                     Text(
                       userName,
+
                       style: TextStyle(
                         fontSize: 22,
                         fontWeight: FontWeight.bold,
@@ -152,8 +125,30 @@ class DashboardScreen extends StatelessWidget {
             ),
 
             SizedBox(height: 25),
+            SizedBox(
+              width: double.infinity,
 
-            // ✅ SUBJECT TITLE
+              child: ElevatedButton.icon(
+                icon: Icon(Icons.cloud),
+
+                label: Text('Open API Courses'),
+
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.blue,
+                  foregroundColor: Colors.white,
+                  padding: EdgeInsets.symmetric(vertical: 14),
+                ),
+
+                onPressed: () {
+                  Navigator.push(
+                    context,
+
+                    MaterialPageRoute(builder: (_) => CourseScreen()),
+                  );
+                },
+              ),
+            ),
+
             Text(
               'Subjects',
 
@@ -169,32 +164,25 @@ class DashboardScreen extends StatelessWidget {
             Text(
               'Select a subject to continue',
 
-              style: TextStyle(
-                color: Colors.grey,
-              ),
+              style: TextStyle(color: Colors.grey),
             ),
 
             SizedBox(height: 20),
 
-            // ✅ SUBJECT LIST
             Expanded(
               child: ListView.separated(
                 itemCount: subjects.length,
 
-                separatorBuilder: (_, __) =>
-                    SizedBox(height: 10),
+                separatorBuilder: (_, __) => SizedBox(height: 10),
 
                 itemBuilder: (context, index) {
-
                   return Container(
-                    padding:
-                        EdgeInsets.symmetric(vertical: 5),
+                    padding: EdgeInsets.symmetric(vertical: 5),
 
                     decoration: BoxDecoration(
                       color: Colors.white,
 
-                      borderRadius:
-                          BorderRadius.circular(12),
+                      borderRadius: BorderRadius.circular(12),
 
                       boxShadow: [
                         BoxShadow(
@@ -206,15 +194,10 @@ class DashboardScreen extends StatelessWidget {
                     ),
 
                     child: ListTile(
-
                       leading: CircleAvatar(
-                        backgroundColor:
-                            Colors.blue.shade100,
+                        backgroundColor: Colors.blue.shade100,
 
-                        child: Icon(
-                          Icons.book,
-                          color: Colors.blue,
-                        ),
+                        child: Icon(Icons.book, color: Colors.blue),
                       ),
 
                       title: Text(
@@ -233,15 +216,12 @@ class DashboardScreen extends StatelessWidget {
                       ),
 
                       onTap: () {
-
                         Navigator.push(
                           context,
 
                           MaterialPageRoute(
                             builder: (_) =>
-                                DetailScreen(
-                              subject: subjects[index],
-                            ),
+                                DetailScreen(subject: subjects[index]),
                           ),
                         );
                       },
